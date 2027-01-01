@@ -1,4 +1,9 @@
 {% extends 'blank_layout.html' %}
 {% block content %}
 <h1>list</h1>
+{% for i in movies %}
+<h1>Tittle:{{ i.title | upper }}</h1>
+<p>Summary:{{i.Summary | default:"no Summary"}}</p>
+<p>Year:{{i.year}}</p>
+{% endfor %}
 {% endblock %}
